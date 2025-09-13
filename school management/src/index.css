@@ -1,0 +1,37 @@
+:root {
+  font-family: 'Montserrat', sans-serif;
+
+  /* color-scheme: light dark; */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.bg-blue{
+  background-color: #5644FF;
+}
+.bg_white{
+  background-color: #F6F6F6;
+}
+.bg_blueligth{
+  background-color: #5644FF1A;
+}
+.bg_yellowligth{
+  background-color: #D9AE004D;
+}
+.bg_pinkligth{
+  background-color: #E732624D;
+}
+
+
+.text_h4{
+  font-size: 28px;
+  font-weight: 700;
+}
